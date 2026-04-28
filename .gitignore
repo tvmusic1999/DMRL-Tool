@@ -1,0 +1,27 @@
+# Quellen mit Drittanbieter-Copyright — NICHT ins Public-Repo
+SBL_DMSL_000.01_de.xlsm
+VANK-NSC-Liste.xlsx
+NSG_3.4_IncodeSchemaMatrix.xlsx
+s1000d_Iss_*.pdf
+*.pdf
+
+# Excel-Lockfiles
+~$*.xlsx
+~$*.xlsm
+
+# Projekt-Exporte (sensible Daten möglich)
+*_REDAKTION.xlsx
+*_TEAM.xlsx
+DMRL.csv
+SBL.csv
+NCAGE.csv
+
+# Laufzeit-/Editor-Artefakte
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Persönliche Projekt-Speicherstände
+*-Projekt.json
+DMRL-Projekt*.json
